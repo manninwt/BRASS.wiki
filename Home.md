@@ -4,7 +4,7 @@ The goal of this project is to present a usable system for improving the process
 
 The project focuses on creating a system that will allow users to dynamically update specific routes without overwriting previous routes.
 
-[BRASS Project Description](https://github.com/manninwt/SeniorDesign/blob/master/Project-Description.md)
+[BRASS Project Description](https://github.com/manninwt/BRASS/blob/master/BRASS/Assignments/Project-Description.md)
 
 ## Navigation
 [Getting Started](Getting-Started)  
