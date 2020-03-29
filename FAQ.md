@@ -1,8 +1,8 @@
 ## General Questions
 ### Question
-What is this page?
+What are some of the features of BRASS?
 ### Answer
-This is where the frequently asked questions get answered.
+Given a set of addresses and a number of buses, BRASS creates stops that efficiently groups students and then creates routes that enable drivers to pick up and drop off the highest of students in the least amount of time. Also, BRASS also allows students, drivers, and transportation directors to view information for these routes. 
 
 <br>
 
