@@ -20,17 +20,29 @@ A guide for how the user can use the BRASS web application and any back-end data
 
 ## Web Application Page Navigation
 
-### Home Page
+## Home Page
+![](https://github.com/manninwt/BRASS/blob/Assignment/BRASS/HomePageScreenShot_TEMP.PNG)
 
-### Student Page
+The Home Page is the main landing page of the B.R.A.S.S application. From here users can navigate to the subsequent pages of the application, as well as log out of the system.
 
-### Routes Page
+### Map
+The map displays the route for the bus selected in the drop down menu. Each bus can be individually selected, or the "All Buses" option can be selected to show a large map with all routes displayed.
 
-### Drivers Page
+### Bus Selection
+The Bus Selection dropdown allows users to specify which bus' information the page should focus on. The map will display the route of the bus, as mentioned above, and the bus' general information will be displayed in the text box beneath the drop down. This includes information such as: the bus' status, the bus's capacity, whether or not the bus is handicap accessible, the bus's driver, and its assigned route.
 
-### School Page
+### Header Navigation
+Each screen has a similar header navigation, located at the top of the page. The B.R.A.S.S logo at the top left of the header section will take the user back to the home page of the application, while the middle tabs will take the user to the subsequent tab pages. Finally, the log out button on the upper right of the header section will log the user out of the web application
 
-### Misc. Routes Page
+## Students Page
+
+## Buses Page
+
+## Drivers Page
+
+## Routes Page
+
+## School Page
 
 <br>
 
