@@ -8,6 +8,5 @@ The project focuses on creating a system that will allow users to dynamically up
 
 ## Navigation
 [Getting Started](Getting-Started)  
-[Installation Guide](Installation-Guide)  
 [User Guide](User-Guide)  
 [FAQ](FAQ)  
