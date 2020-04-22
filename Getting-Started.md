@@ -1,7 +1,3 @@
-### Setup - Installing
-Visit the Installation Guide page to learn how to setup the server back-end and client front-end for your use.  
-[Installation Guide](https://github.com/manninwt/BRASS/wiki/Installation-Guide)  
-
 ### Learning more
 [User Guide](https://github.com/manninwt/BRASS/wiki/User-Guide)  
 [FAQ](https://github.com/manninwt/BRASS/wiki/FAQ)  
